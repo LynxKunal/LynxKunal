@@ -5,8 +5,7 @@
 -->
 
 <div align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Nakul — Computer Science and Engineering | NIT Durgapur" />
-  <br />
+![Nakul - NIT Durgapur](https://raw.githubusercontent.com/LynxKunal/LynxKunal/main/profile-banner.svg)
   <h3>Computer Science &amp; Engineering · NIT Durgapur</h3>
   <p><em>Building with curiosity. Learning by doing. Improving one commit at a time.</em></p>
   <p>
