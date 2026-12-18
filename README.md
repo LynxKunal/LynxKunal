@@ -3,9 +3,8 @@
   Create a PUBLIC repository named exactly: LynxKunal
   Upload this README.md and the assets/ folder to its default branch.
 -->
-
-<div align="center">
 ![Nakul - NIT Durgapur](./profile-banner.png)
+<div align="center">
   <h3>Computer Science &amp; Engineering · NIT Durgapur</h3>
   <p><em>Building with curiosity. Learning by doing. Improving one commit at a time.</em></p>
   <p>
