@@ -18,14 +18,19 @@
 ---
 
 ## `Who am i ?`
+## Hi, I'm Nakul 👋
+B.Tech Computer Science student at **NIT Durgapur**, working at the intersection of
+**machine learning, data science, quantitative thinking and systems**.
 
-Hey, I'm **Nakul** — a Computer Science student at **NIT Durgapur** interested in understanding how things work under the hood and building useful software.
+**Interests**
+- 🤖 AI / ML and data science
+- 📈 Quantitative finance
+- 🏗️ System design and efficient data structures
+- 🧩 Algorithms and problem solving
 
-I enjoy problem-solving, writing clean C++ code, exploring software engineering fundamentals, and gradually moving deeper into AI and machine learning.
-
-- **Currently focused on:** DSA, software engineering fundamentals, and AI/ML foundations.
-- **I value:** readable code, strong fundamentals, and learning through projects.
-- **Open to:** collaborating on interesting student and open-source projects.
+**Projects**
+- 🧠 [LRU Cache](https://github.com/nakulnilesh04/lru-cache-cpp): O(1) generic cache in C++17
+- 🗜️ [Huffman Compression Engine](https://github.com/nakulnilesh04/huffman-compression-engine): lossless compression with an encryption layer
 
 ## `Tech_stack`
 
@@ -58,7 +63,7 @@ A C++ project exploring lossless compression and a lightweight encryption layer.
 - Designed around **O(n log n)** heap-based processing.
 - Achieved up to **45% size reduction on tested inputs**; results depend on the input data.
 
-> Add the repository link here once this project is published publicly.
+🗜️ [Huffman Compression Engine](https://github.com/nakulnilesh04/huffman-compression-engine): lossless compression with an encryption layer
 
 ## `Currently_learning`
 
