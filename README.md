@@ -29,8 +29,8 @@ B.Tech Computer Science student at **NIT Durgapur**, working at the intersection
 - 🧩 Algorithms and problem solving
 
 **Projects**
-- 🧠 [LRU Cache](https://github.com/nakulnilesh04/lru-cache-cpp): O(1) generic cache in C++17
-- 🗜️ [Huffman Compression Engine](https://github.com/nakulnilesh04/huffman-compression-engine): lossless compression with an encryption layer
+- 🧠 [LRU Cache](https://github.com/LynxKunal/lru-cache-cpp.git): O(1) generic cache in C++17
+- 🗜️ [Huffman Compression Engine](https://github.com/LynxKunal/huffman-compression-engine.git): lossless compression with an encryption layer
 
 ## `Tech_stack`
 
