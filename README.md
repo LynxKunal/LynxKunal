@@ -71,5 +71,5 @@ A C++ project exploring lossless compression and a lightweight encryption layer.
 <div align="center">
   <sub>Less noise. Better fundamentals. More things built.</sub>
   <br />
-  <sub>Thanks for stopping by ✦</sub>
+  <sub>Thanks for stopping by!!!</sub>
 </div>
