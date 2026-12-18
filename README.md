@@ -19,7 +19,7 @@
 
 ---
 
-## `whoami`
+## `Who am i ?`
 
 Hey, I'm **Nakul** — a Computer Science student at **NIT Durgapur** interested in understanding how things work under the hood and building useful software.
 
@@ -29,7 +29,7 @@ I enjoy problem-solving, writing clean C++ code, exploring software engineering 
 - **I value:** readable code, strong fundamentals, and learning through projects.
 - **Open to:** collaborating on interesting student and open-source projects.
 
-## `tech_stack`
+## `Tech_stack`
 
 <p>
   <img src="https://img.shields.io/badge/C-111827?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" />
@@ -49,7 +49,7 @@ I enjoy problem-solving, writing clean C++ code, exploring software engineering 
 | Object-Oriented Programming | VS Code · GCC/G++ |
 | DBMS · SQL | MySQL |
 
-## `selected_work`
+## `Selected_work`
 
 ### Huffman-Based File Compression & Encryption Engine
 
@@ -62,7 +62,7 @@ A C++ project exploring lossless compression and a lightweight encryption layer.
 
 > Add the repository link here once this project is published publicly.
 
-## `currently_learning`
+## `Currently_learning`
 
 - Strengthening DSA patterns and problem-solving.
 - Deepening foundations in operating systems, DBMS, and system design.
