@@ -63,7 +63,7 @@ A C++ project exploring lossless compression and a lightweight encryption layer.
 - Designed around **O(n log n)** heap-based processing.
 - Achieved up to **45% size reduction on tested inputs**; results depend on the input data.
 
-🗜️ [Huffman Compression Engine](https://github.com/nakulnilesh04/huffman-compression-engine): lossless compression with an encryption layer
+🗜️ [Huffman Compression Engine](https://github.com/LynxKunal/huffman-compression-engine.git): lossless compression with an encryption layer
 
 ## `Currently_learning`
 
